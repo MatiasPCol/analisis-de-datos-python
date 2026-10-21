@@ -14,7 +14,12 @@ juego_barato = nombres[posicion_barato]
 promedio = np.mean(precios)
 cantidad_juegos = np.size(nombres)
 
-print(f"El juego de mayor precio es el {juego_caro}, con un precio de ${caro}")
+mayor50k = nombres[precios < 50000]
+
+print(f"\nEl juego de mayor precio es el {juego_caro}, con un precio de ${caro}")
 print(f"El juego de menor precio es el {juego_barato}, con un precio de ${barato}")
 print(f"El precio promedio de los juegos es de ${promedio}")
-print(f"La cantidad de juegos es de {cantidad_juegos}")
+print(f"La cantidad de juegos es de {cantidad_juegos}\n")
+print(f"\nJuegos por menos de $50000")
+for i in mayor50k:
+    print(f"{i}")

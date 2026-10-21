@@ -1,5 +1,11 @@
-Modifica tu programa para que muestre estos resultados:
-- El videojuego más caro y su precio.
-- El videojuego más barato y su precio.
-- El promedio de los precios.
-- La cantidad de videojuegos analizados.
+🎮 Tarea: filtro de videojuegos
+Tu cliente quiere que el programa también muestre los nombres de todos los videojuegos que cuestan menos de $50.000.
+
+Recuerda que ya tienes estos arrays:
+- nombres
+- precios
+Y ya aprendiste a filtrar con condiciones booleanas.
+Tus requisitos
+1. Crear una variable que almacene los nombres de los juegos que cuestan menos de $50.000.
+2. Mostrar esos nombres con un print().
+3. No modificar los cálculos que ya funcionan.
