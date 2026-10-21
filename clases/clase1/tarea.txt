@@ -1,18 +1,9 @@
-🎯 Requisitos del cliente
-1. Calcular los ingresos por videojuego.
 
-Debes obtener cuánto dinero ha generado cada juego según su precio y la cantidad de unidades vendidas.
+🚀 Siguiente reto: análisis de ventas
+GameZone quiere descubrir qué videojuegos vendieron más unidades que el promedio de ventas de todo el catálogo.
 
-2. Identificar el videojuego más rentable en ventas.
-
-Muestra su nombre y el dinero que ha generado.
-
-3. Calcular los ingresos totales de la tienda.
-
-El gerente necesita conocer cuánto dinero han generado, en conjunto, las ventas de los cinco videojuegos.
-⚙️ Restricciones
-- Utiliza NumPy para realizar los cálculos.
-- No modifiques los arrays originales.
-- No uses bucles for para hacer los cálculos.
-- Puedes usar las funciones de NumPy que ya conoces y descubrir alguna nueva.
-- Organiza el código en variables con nombres claros.
+Debes utilizar NumPy para:
+1. Calcular el promedio de unidades_vendidas.
+2. Identificar qué videojuegos superan ese promedio.
+3. Mostrar sus nombres y sus unidades vendidas.
+Restricción: no utilices bucles for para realizar los cálculos.
