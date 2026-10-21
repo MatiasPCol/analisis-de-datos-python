@@ -1,11 +1,18 @@
-🏢 Reto empresarial: El juego más caro del catálogo
-Situación: Una tienda de videojuegos quiere identificar cuál es el juego más caro entre aquellos cuyo precio esté entre $40.000 y $100.000, ambos valores incluidos.
+🎯 Requisitos del cliente
+1. Calcular los ingresos por videojuego.
 
-Tu misión: Utilizando los arrays nombres y precios que ya tienes, debes encontrar el juego que cumpla esas condiciones y mostrar en pantalla:
-- El nombre del juego más caro dentro de ese rango.
-- Su precio exacto.
-Requisitos:
-- Debes utilizar NumPy.
-- Debes filtrar los precios antes de buscar el máximo.
-- Debes relacionar el precio máximo con el nombre del juego correspondiente.
-- No puedes modificar los arrays originales.
+Debes obtener cuánto dinero ha generado cada juego según su precio y la cantidad de unidades vendidas.
+
+2. Identificar el videojuego más rentable en ventas.
+
+Muestra su nombre y el dinero que ha generado.
+
+3. Calcular los ingresos totales de la tienda.
+
+El gerente necesita conocer cuánto dinero han generado, en conjunto, las ventas de los cinco videojuegos.
+⚙️ Restricciones
+- Utiliza NumPy para realizar los cálculos.
+- No modifiques los arrays originales.
+- No uses bucles for para hacer los cálculos.
+- Puedes usar las funciones de NumPy que ya conoces y descubrir alguna nueva.
+- Organiza el código en variables con nombres claros.
