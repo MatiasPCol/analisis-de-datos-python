@@ -1,6 +1,5 @@
-Tu misión es crear un pequeño análisis que permita conocer:
-1. El precio total de todos los videojuegos.
-2. El precio promedio.
-3. El videojuego más caro, expresado como su precio máximo.
-4. El videojuego más barato, expresado como su precio mínimo.
-5. La cantidad total de precios almacenados.
+Modifica tu programa para que muestre estos resultados:
+- El videojuego más caro y su precio.
+- El videojuego más barato y su precio.
+- El promedio de los precios.
+- La cantidad de videojuegos analizados.
