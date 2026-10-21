@@ -3,23 +3,18 @@ import numpy as np
 nombres = np.array(["GTA V", "Minecraft", "Hollow Knight", "Call of Duty", "FIFA"])
 precios = np.array([45000, 80000, 35000, 120000, 65000])
 
-caro = np.max(precios)
-posicion_caro = np.where(precios == caro)[0][0]
-juego_caro = nombres[posicion_caro]
+juegos_nombre = nombres[(precios >= 40000) & (precios <= 100000)]
+juegos_precio = precios[(precios >= 40000) & (precios <= 100000)]
 
-barato = np.min(precios)
-posicion_barato = np.where(precios == barato)[0][0]
-juego_barato = nombres[posicion_barato]
 
-promedio = np.mean(precios)
-cantidad_juegos = np.size(nombres)
+juegos_dic = dict(zip(juegos_nombre, juegos_precio))
 
-mayor50k = nombres[precios < 50000]
+juego_maximo_precio = np.max(juegos_precio)
+posicion_maximo = np.where(juegos_precio == juego_maximo_precio)[0][0]
 
-print(f"\nEl juego de mayor precio es el {juego_caro}, con un precio de ${caro}")
-print(f"El juego de menor precio es el {juego_barato}, con un precio de ${barato}")
-print(f"El precio promedio de los juegos es de ${promedio}")
-print(f"La cantidad de juegos es de {cantidad_juegos}\n")
-print(f"\nJuegos por menos de $50000")
-for i in mayor50k:
-    print(f"{i}")
+juego_maximo = nombres[posicion_maximo]
+
+print(f"El juego con mayor precio es el {juego_maximo} con un costo de ${juego_maximo_precio}\n")
+
+for juego, precio in juegos_dic.items():
+    print(f"Juego en rango: {juego}, Precio: {precio}")

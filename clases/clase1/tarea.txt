@@ -1,11 +1,11 @@
-🎮 Tarea: filtro de videojuegos
-Tu cliente quiere que el programa también muestre los nombres de todos los videojuegos que cuestan menos de $50.000.
+🏢 Reto empresarial: El juego más caro del catálogo
+Situación: Una tienda de videojuegos quiere identificar cuál es el juego más caro entre aquellos cuyo precio esté entre $40.000 y $100.000, ambos valores incluidos.
 
-Recuerda que ya tienes estos arrays:
-- nombres
-- precios
-Y ya aprendiste a filtrar con condiciones booleanas.
-Tus requisitos
-1. Crear una variable que almacene los nombres de los juegos que cuestan menos de $50.000.
-2. Mostrar esos nombres con un print().
-3. No modificar los cálculos que ya funcionan.
+Tu misión: Utilizando los arrays nombres y precios que ya tienes, debes encontrar el juego que cumpla esas condiciones y mostrar en pantalla:
+- El nombre del juego más caro dentro de ese rango.
+- Su precio exacto.
+Requisitos:
+- Debes utilizar NumPy.
+- Debes filtrar los precios antes de buscar el máximo.
+- Debes relacionar el precio máximo con el nombre del juego correspondiente.
+- No puedes modificar los arrays originales.
