@@ -1,6 +1,6 @@
-# Aprendiendo librerías: NumPy y Pandas
+# Análisis de datos con Python
 
-Aquí guardo mis prácticas y proyectos de análisis y limpieza de datos con Python, NumPy y Pandas. Los voy haciendo mientras estudio el Técnico en Programación de Software del SENA.
+Proyectos de análisis y limpieza de datos con Python, NumPy y Pandas. Los voy haciendo mientras estudio el Técnico en Programación de Software del SENA.
 
 ## Proyectos
 
