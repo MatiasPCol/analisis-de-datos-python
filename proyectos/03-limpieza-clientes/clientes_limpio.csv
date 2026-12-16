@@ -1,0 +1,12 @@
+﻿id,nombre,ciudad,edad,compras,registro,mes
+1,Ana Gómez,Pereira,25,120000,2026-01-15,1
+2,Luis Pérez,Bogotá,34,85000,2026-02-03,2
+3,María López,Medellín,36,109500,2026-03-15,3
+4,Carlos Ruiz,Cali,41,230000,2026-04-10,4
+5,Sofía Díaz,Pereira,29,54000,2026-05-22,5
+6,Pedro Mora,Bogotá,36,99000,2026-06-01,6
+7,Laura Castro,Medellín,38,109500,,
+8,Sin nombre,Cali,50,150000,2026-07-19,7
+9,Juan Rojas,Pereira,22,47000,2026-08-05,8
+10,Camila Vega,Bogotá,31,310000,2026-09-30,9
+11,Andrés Silva,Cali,45,76000,2026-10-12,10
